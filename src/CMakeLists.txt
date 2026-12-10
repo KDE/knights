@@ -87,9 +87,7 @@ target_link_libraries(knights
      KDEGames6
      KF6::CoreAddons
      KF6::Crash
-     KF6::Solid
      KF6::WidgetsAddons
-     KF6::DBusAddons
      KF6::XmlGui
      KF6::Plotting
      KF6::Completion
@@ -97,9 +95,7 @@ target_link_libraries(knights
      KF6::TextWidgets
      KF6::Wallet
      Qt6::Network
-     Qt6::Svg
      Qt6::Gui
-     Qt6::Concurrent
 )
 
 install(TARGETS knights ${KDE_INSTALL_TARGETS_DEFAULT_ARGS} )
