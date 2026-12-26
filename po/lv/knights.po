@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the knights package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: knights\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2025-03-04 16:48+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -185,7 +186,7 @@ msgstr[2] " gājienu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Chess Engines"
-msgstr "Šaha dzinis"
+msgstr "Šaha dzinēji"
 
 #: gamedialog.cpp:359
 #, kde-format
@@ -224,7 +225,7 @@ msgstr "&Datora dzinis:"
 #: gamedialog.ui:78
 #, kde-format
 msgid "Player 1's Color"
-msgstr "1. spēlētāja krāsa:"
+msgstr "1. spēlētāja krāsa"
 
 #. i18n: ectx: property (text), widget (QRadioButton, colorBlack)
 #: gamedialog.ui:103
@@ -315,7 +316,7 @@ msgstr "%1 jums piedāvā neizšķirtu"
 msgid "%2 would like to take back a half move"
 msgid_plural "%2 would like to take back %1 half moves"
 msgstr[0] "%2 vēlas atsaukt %1 pusgājienu"
-msgstr[1] "%2 vēlas atsaukt %1 pusgājienu"
+msgstr[1] "%2 vēlas atsaukt %1 pusgājienus"
 msgstr[2] "%2 vēlas atsaukt %1 pusgājienu"
 
 #: gamemanager.cpp:529
@@ -409,7 +410,7 @@ msgstr "Pielāgota"
 #: knights.cpp:140
 #, kde-format
 msgid "%1 is thinking…"
-msgstr "%1 domā..."
+msgstr "%1 domā…"
 
 #: knights.cpp:147
 #, kde-format
@@ -451,7 +452,7 @@ msgstr "Paņemt atpakaļ savu pēdējo gājienu"
 #, kde-format
 msgctxt "@action"
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: knights.cpp:211
 #, kde-format
@@ -533,13 +534,13 @@ msgstr "Atvērt datni"
 #: knights.cpp:300 knights.cpp:668
 #, kde-format
 msgid "Portable game notation (*.pgn)"
-msgstr "Partijas pārnesamā notācija (*.png)"
+msgstr "Partijas pārnesamā notācija (*.pgn)"
 
 #: knights.cpp:463
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: knights.cpp:467
 #, kde-format
@@ -603,13 +604,13 @@ msgstr "Spēle beidzās ar <em>melno</em> uzvaru"
 #, kde-format
 msgctxt "Player name, then <White as in the player with white pieces"
 msgid "The game ended with a victory for <em>%1</em>, playing White"
-msgstr "Spēle beidzās ar balto spēlētāja <em>%1</em> uzvaru."
+msgstr "Uzvarēja <em>%1</em>, spēlējot ar baltajiem"
 
 #: knights.cpp:578
 #, kde-format
 msgctxt "Player name, then Black as in the player with black pieces"
 msgid "The game ended with a victory for <em>%1</em>, playing Black"
-msgstr "Spēle beidzās ar melno spēlētāja <em>%1</em> uzvaru."
+msgstr "Uzvarēja <em>%1</em>, spēlējot ar melnajiem"
 
 #: knights.cpp:624
 #, kde-format
@@ -642,13 +643,14 @@ msgstr "Galdiņa motīvs"
 #: knights.kcfg:15
 #, kde-format
 msgid "whether to show a confirmation dialog before discarding game history"
-msgstr "vai parādīt apstiprināšanas lodziņu pirms spēles vēstures izmešanas"
+msgstr ""
+"vai parādīt apstiprināšanas dialoglodziņu pirms spēles vēstures izmešanas"
 
 #. i18n: ectx: label, entry (dontAskInternal), group (Notification Messages)
 #: knights.kcfg:19
 #, kde-format
 msgid "internal variable controlling the confirm dialog"
-msgstr "iekšējā vērtība apstiprināšanas lodziņa kontrolēšanai"
+msgstr "iekšējā vērtība apstiprināšanas dialoglodziņa kontrolēšanai"
 
 #. i18n: ectx: label, entry (animationSpeed), group (Preferences)
 #: knights.kcfg:31
@@ -702,7 +704,7 @@ msgstr "rādīt pretinieka gājiena norādi"
 #: knights.kcfg:68
 #, kde-format
 msgid "show clocks when time control is in use"
-msgstr "rādīt pulksteņos, izmantojot laika kontroli"
+msgstr "rādīt pulksteņus, izmantojot laika kontroli"
 
 #. i18n: ectx: label, entry (showChat), group (Preferences)
 #: knights.kcfg:72
@@ -741,14 +743,14 @@ msgid ""
 "the number of moves the player has to make in the specified time (for "
 "Conventional time control)"
 msgstr ""
-"gājienu skaists, kas spēlētājiem ir jāveic noteiktajā laikā (tradicionālajai "
+"gājienu skaits, kas spēlētājiem ir jāveic noteiktajā laikā (tradicionālajai "
 "laika kontrolei)"
 
 #. i18n: ectx: label, entry (timeEnabled), group (Time Control)
 #: knights.kcfg:98
 #, kde-format
 msgid "whether time limits are enabled and displayed"
-msgstr "vai ir ieslēgti un parādīti limiti"
+msgstr "vai ir ieslēgti un parādīti laika limiti"
 
 #. i18n: ectx: label, entry (player1Protocol), group (Protocols)
 #. i18n: ectx: label, entry (player2Protocol), group (Protocols)
@@ -763,15 +765,13 @@ msgstr "1. spēlētāja izmantotais protokols"
 msgid ""
 "the local human player's color in a game against a computer or over the "
 "Internet."
-msgstr ""
-"lokālā cilvēka spēlētāja krāsa spēlē pret datora kontrolētu spēlētāju "
-"tiešsaistē."
+msgstr "lokālā cilvēka spēlētāja krāsa spēlē pret datoru vai internetā."
 
 #. i18n: ectx: label, entry (programs), group (Protocols)
 #: knights.kcfg:130
 #, kde-format
 msgid "list of programs to run for playing against the computer"
-msgstr "saraksta ar palaižamajām programmām, spēlējot pret datoru"
+msgstr "saraksts ar programmām, ko palaist, spēlējot pret datoru"
 
 #. i18n: ectx: label, entry (player1Program), group (Protocols)
 #: knights.kcfg:134
@@ -801,7 +801,7 @@ msgid ""
 "the memory size used by computer engines, when the difficulty is set to "
 "Configurable"
 msgstr ""
-"datora dziņa izmantotais atmiņas dziļums, kad grūtība ir iestatīta uz "
+"datora dziņa izmantotās atmiņas apjoms, kad grūtība ir iestatīta uz "
 "konfigurējamu"
 
 #. i18n: ectx: label, entry (servers), group (Protocols)
@@ -826,19 +826,19 @@ msgstr "lietotājvārds lapā „Free Internet Chess Server“"
 #: knights.kcfg:162
 #, kde-format
 msgid "whether to log in as guest"
-msgstr "vai ierakstīties kā viesim"
+msgstr "vai pierakstīties kā viesim"
 
 #. i18n: ectx: label, entry (autoLogin), group (Protocols)
 #: knights.kcfg:166
 #, kde-format
 msgid "whether to log in to chess server automatically"
-msgstr "vai automātiski ierakstīties šaha serverī"
+msgstr "vai automātiski pierakstīties šaha serverī"
 
 #. i18n: ectx: label, entry (computerDelay), group (Protocols)
 #: knights.kcfg:170
 #, kde-format
 msgid "delay before a computer's move is reported, in milliseconds"
-msgstr "ir ziņota aizture pirms datora gājiena, milisekundēs"
+msgstr "aizture milisekundēs, pirms tiek paziņots datora gājiens"
 
 #. i18n: ectx: label, entry (engineConfigurations), group (Protocols)
 #: knights.kcfg:174
@@ -931,8 +931,7 @@ msgstr "Dave Kaye"
 #: main.cpp:56
 #, kde-format
 msgid "Help with new theme features and rendering without KGameRenderer"
-msgstr ""
-"Palīdzēja mums ar jaunu motīvu iespējām un atveidošanu bez „KGameRenderer“."
+msgstr "Palīdzība ar jaunām motīvu iespējām un atveidošanu bez „KGameRenderer“"
 
 #: main.cpp:57
 #, kde-format
@@ -1025,7 +1024,7 @@ msgstr "Ātras"
 #: prefs_base.ui:44
 #, kde-format
 msgid "Normal"
-msgstr "Normālas"
+msgstr "Parastas"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_animationSpeed)
 #: prefs_base.ui:49
@@ -1112,13 +1111,13 @@ msgstr "Atskaņot skaņas"
 #: prefs_base.ui:161
 #, kde-format
 msgid "Flip the board in local matches between humans"
-msgstr "Apgriezt galdiņu, spēlējot lokālas partijas star cilvēkiem"
+msgstr "Apgriezt galdiņu, spēlējot lokālas partijas starp cilvēkiem"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_askDiscard)
 #: prefs_base.ui:168
 #, kde-format
 msgid "Show confirmation dialog before closing"
-msgstr "Pirms aizvēršanas parādīt apstiprinājuma lodziņu"
+msgstr "Pirms aizvēršanas parādīt apstiprinājuma dialoglodziņu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, PromotionWidget)
 #: promotiondialog.ui:14
@@ -1184,8 +1183,7 @@ msgid ""
 "Program <code>%1</code> could not be started, please check that it is "
 "installed."
 msgstr ""
-"Programmu <code>%1</code> neizdodas palaist. Pārbaudiet, vai tā ir "
-"ieinstalēta."
+"Programmu <code>%1</code> neizdodas palaist. Pārbaudiet, vai tā ir instalēta."
 
 #: proto/computerprotocol.cpp:51
 #, kde-format
@@ -1200,7 +1198,7 @@ msgstr "Palaista sesija"
 #: proto/ficsdialog.cpp:73
 #, kde-format
 msgid "Logging in…"
-msgstr "Ierakstās..."
+msgstr "Ierakstās…"
 
 #: proto/ficsdialog.cpp:114
 #, kde-format
@@ -1223,7 +1221,7 @@ msgstr "Konts"
 #: proto/ficsdialog.ui:36
 #, kde-format
 msgid "Log in to the chess server"
-msgstr "Ierakstīties šaha serverī"
+msgstr "Pierakstīties šaha serverī"
 
 #. i18n: ectx: property (text), widget (QLabel, usernameLabel)
 #: proto/ficsdialog.ui:55
@@ -1253,7 +1251,7 @@ msgstr "Ierakstīties automātiski"
 #: proto/ficsdialog.ui:109
 #, kde-format
 msgid "Log in"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #. i18n: ectx: property (text), widget (QPushButton, registerButton)
 #: proto/ficsdialog.ui:129
@@ -1325,7 +1323,7 @@ msgstr "Meklēšanas diagramma"
 #: proto/ficsdialog.ui:241
 #, kde-format
 msgid "Current ads arranged by rating and duration"
-msgstr "Pašreizēji sludinājumi pēc reitinga un laika"
+msgstr "Pašreizējie sludinājumi pēc reitinga un laika"
 
 #. i18n: ectx: attribute (title), widget (QWidget, challengeTab)
 #: proto/ficsdialog.ui:258
@@ -1389,12 +1387,12 @@ msgstr "Servera konsole"
 #: proto/ficsprotocol.cpp:152
 #, kde-format
 msgid "Chat with %1"
-msgstr "Čatot ar %1"
+msgstr "Tērzēt ar %1"
 
 #: proto/ficsprotocol.cpp:184
 #, kde-format
 msgid "Login failed"
-msgstr "Ierakstīšanās neizdevās"
+msgstr "Pierakstīšanās neizdevās"
 
 #: proto/ficsprotocol.cpp:190
 #, kde-format
@@ -1415,7 +1413,7 @@ msgstr "Nav kļūdu"
 #: proto/protocol.cpp:57
 #, kde-format
 msgid "User Canceled"
-msgstr "Lietotājs atcelts"
+msgstr "Lietotājs atcēla"
 
 #: proto/protocol.cpp:60
 #, kde-format
