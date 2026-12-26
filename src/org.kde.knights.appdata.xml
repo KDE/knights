@@ -123,7 +123,7 @@
     <p xml:lang="it">KNights è un gioco di scacchi. Come giocatore, il tuo obbiettivo è sconfiggere il tuo avversario facendo scacco matto al suo re.</p>
     <p xml:lang="ka">KNights ჭადრაკის თამაშია. როგორც მოთამაშის, თქვენი ვალდებულებაა მეტოქის მეფეს შახი გამოუცხადოთ.</p>
     <p xml:lang="ko">KNights는 체스 게임입니다. 플레이어의 목표는 다른 플레이어의 킹을 쓰러트리는 것입니다.</p>
-    <p xml:lang="lv">„KNights“ ir šaha programma. Tavs uzdevums šajā spēlē ir uzvarēt pretinieku, piesakot šahu viņa karalim.</p>
+    <p xml:lang="lv">„KNights“ ir šaha programma. Tavs uzdevums šajā spēlē ir uzvarēt pretinieku, piesakot matu viņa karalim.</p>
     <p xml:lang="nl">KNights is een schaakspel.Het doel is uw tegenspeler te verslaan door zijn/haar koning schaakmat te zetten.</p>
     <p xml:lang="nn">Knights er eit sjakkspel. Som spelar er målet ditt å slå motspelaren ved å setja kongen i sjakkmatt.</p>
     <p xml:lang="pl">KSkoczki jest grą w szachy. Jako gracz, twoim celem jest pokonanie przeciwnika poprzez zaszachowanie jego króla.</p>
@@ -255,7 +255,7 @@
       <li xml:lang="it">Gioca contro qualsiasi programma di computer che supporti il protocollo XBoard</li>
       <li xml:lang="ka">ითამაშეთ ნებისმიერი კომპიუტერული პროგრამის წინააღმდეგ, რომელსაც XBoard-ის პროტოკოლის მხარდაჭერა გააჩნია</li>
       <li xml:lang="ko">XBoard 프로토콜을 지원하는 컴퓨터 프로그램과 대결</li>
-      <li xml:lang="lv">Spēlē pret jebkuru datorprogrammu, kas atbalsts „XBoard“ protokolu</li>
+      <li xml:lang="lv">Spēlē pret jebkuru datorprogrammu, kas atbalsta „XBoard“ protokolu</li>
       <li xml:lang="nl">Tegen een elk computerprogramma spelen dat het XBoard-protocol ondersteunt</li>
       <li xml:lang="nn">Spel mot alle dataprogram som støttar XBoard-protokollen</li>
       <li xml:lang="pl">Gra przeciwko programowi komputerowemu, który obsługuje protokół XBoard</li>
@@ -427,7 +427,7 @@
       <li xml:lang="it">Contrassegni per mosse possibili, ultima mossa dell'avversario e fonti di controllo</li>
       <li xml:lang="ka">მარკეტები შესაძლო სვლებისთვის, მეტოქის ბოლო სვლა და შემოწმების წყაროები</li>
       <li xml:lang="ko">움직일 수 있는 위치, 상대방의 마지막 움직임과 확인 기준 표시</li>
-      <li xml:lang="lv">Iespējamo gājienu marķieri, pretinieka pēdējais gājiens un pārbaudes avoti</li>
+      <li xml:lang="lv">Iespējamo gājienu, pretinieka pēdējā gājiena un šahu pieteikušo figūru marķieri</li>
       <li xml:lang="nl">Markeringen voor mogelijke zetten, de laatste zet van de tegenstander en bronnen voor controle</li>
       <li xml:lang="nn">Markering av moglege trekk, det siste siste trekket til motspelaren og av kjelder til sjakk</li>
       <li xml:lang="pl">Znaczniki możliwych ruchów, ostatni ruch przeciwnika i powody szachu</li>
@@ -642,7 +642,7 @@
       <li xml:lang="it">Viste per il gioco in un server di scacchi, incluso un grafico per la ricerca, una consolle testuale e un'estensione per la chat</li>
       <li xml:lang="ka">ხედები ჭადრაკის სერვერზე თამაშისთვის, ძებნის გრაფიკის, ტექსტური კონსოლის და ჩატის ვიჯეტის ჩათვლით</li>
       <li xml:lang="ko">온라인 체스 서버에서 플레이 가능, 탐색 그래프, 텍스트 콘솔, 채팅 위젯 지원</li>
-      <li xml:lang="lv">Dažādi skati, spēlējot uz šaha servera, tostarp, meklēšanas diagramma, teksta konsole un tērzēšanas logdaļa</li>
+      <li xml:lang="lv">Dažādi skati, spēlējot uz šaha servera, tostarp, meklēšanas diagramma, teksta konsole un tērzēšanas logrīks</li>
       <li xml:lang="nl">Weergaven voor spelen op een schaakserver, inclusief een zoekgrafiek, tekstconsole en chat-widget</li>
       <li xml:lang="nn">Visingar for speling via sjakktenarar, med støtte for søkjegraf, tekstkonsoll og pratevindauge</li>
       <li xml:lang="pl">Oglądanie gier na serwerze szachowym, z uwzgldnieniem tabeli wyszukiwania, konsoli tekstowej i okna rozmowy</li>
@@ -685,7 +685,7 @@
       <li xml:lang="it">Opzione per annullare e rifare le mosse</li>
       <li xml:lang="ka">სვლების გაუქმებისა და დაბრუნების შესაძლებლობა</li>
       <li xml:lang="ko">수 실행 취소 및 재실행</li>
-      <li xml:lang="lv">Iespēja atsaukt un atatsaukt gājienus</li>
+      <li xml:lang="lv">Iespēja atsaukt un atkārtot gājienus</li>
       <li xml:lang="nl">Optie om zetten terug te draaien en weer opnieuw te doen</li>
       <li xml:lang="nn">Mogleg å angra og gjer om att trekk</li>
       <li xml:lang="pl">Możliwość cofnięcia i ponowienia ruchów</li>
@@ -771,7 +771,7 @@
       <li xml:lang="it">Supporto per il protocollo UCI (usato da Stockfish, Chessbase e molti altri)</li>
       <li xml:lang="ka">UCI პროტოკოლის მხარდაჭერა (გამოიყენება Stockfish, Cheesebase და სხვების მიერ)</li>
       <li xml:lang="ko">UCI 프로토콜 지원(Stockfish, Chessbase 등에서 지원)</li>
-      <li xml:lang="lv">UCI protokola atbalsts (izmanto „Stockfish“, „Chessbase“ un daudzus citu)</li>
+      <li xml:lang="lv">UCI protokola atbalsts (izmanto „Stockfish“, „Chessbase“ un daudzas citas)</li>
       <li xml:lang="nl">Ondersteuning voor het UCI-protocol (gebruikt door Stockfish, Chessbase en vele anderen)</li>
       <li xml:lang="nn">Støtte for UCI-protokollen (bruk av Stockfish, ChessBase og mange andre)</li>
       <li xml:lang="pl">Obsługa protokołu UCI (używanego przez Stockfish, Chessbase i wielu innych)</li>
@@ -1082,7 +1082,7 @@
       <caption xml:lang="it">Finestra di dialogo «Nuova partita»</caption>
       <caption xml:lang="ka">"ახალი თამაშის" ფანჯარა</caption>
       <caption xml:lang="ko">"새 게임" 대화 상자</caption>
-      <caption xml:lang="lv">„Jaunas partijas“ lodziņš</caption>
+      <caption xml:lang="lv">„Jaunas partijas“ dialoglodziņš</caption>
       <caption xml:lang="nl">Dialoog "Nieuw spel"</caption>
       <caption xml:lang="nn">«Nytt parti»-dialog</caption>
       <caption xml:lang="pl">Okno dialogowe "Nowa Gra"</caption>
@@ -1174,7 +1174,7 @@
       <caption xml:lang="it">Partita in linea - Console FICS</caption>
       <caption xml:lang="ka">თამაშობთ ონლაინ - FICS-ის კონსლი</caption>
       <caption xml:lang="ko">온라인 플레이 - FICS 콘솔</caption>
-      <caption xml:lang="lv">Tiešsaistes spēle— FICS konsole</caption>
+      <caption xml:lang="lv">Tiešsaistes spēle — FICS konsole</caption>
       <caption xml:lang="nl">Online spelen - FICS-console</caption>
       <caption xml:lang="nn">Spelar via nettet – FICS-konsoll</caption>
       <caption xml:lang="pl">Granie przez sieć - Konsola FICS</caption>
