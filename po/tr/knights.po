@@ -5,13 +5,13 @@
 # Ayhan YALÇINSOY <ayhanyalcinsoy@pisilinux.org>, 2014.
 # H. İbrahim Güngör <ibrahim@pardus.org.tr>, 2011.
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2014, 2015.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2024, 2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: extragear-games-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-05-02 19:56+0300\n"
+"PO-Revision-Date: 2026-12-29 23:37+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,12 +19,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "H. İbrahim GÜNGÖR, Ayhan Yalçınsoy, Emir SARI"
+msgstr "H. İbrahim GÜNGÖR, Ayhan YALÇINSOY, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -68,7 +68,7 @@ msgstr "Arama &derinliği:"
 #, kde-format
 msgctxt "Let the engine determine the search depth"
 msgid "Engine default"
-msgstr "Öntanımlı işletke"
+msgstr "İşletke varsayılanı"
 
 #. i18n: ectx: property (text), widget (QLabel, memorySizeLabel)
 #: customdifficultydialog.ui:43
@@ -178,8 +178,8 @@ msgstr[1] " saniye"
 msgctxt "@item:valuesuffix"
 msgid " move"
 msgid_plural " moves"
-msgstr[0] " hareket"
-msgstr[1] " hareket"
+msgstr[0] " hamle"
+msgstr[1] " hamle"
 
 #: gamedialog.cpp:307
 #, kde-format
@@ -212,7 +212,7 @@ msgstr "1. Oyuncu"
 #: gamedialog.ui:35
 #, kde-format
 msgid "Human (&You)"
-msgstr "İnsan (&Sen)"
+msgstr "İnsan (&Siz)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rbPlayer1Engine)
 #: gamedialog.ui:45
@@ -291,7 +291,7 @@ msgstr "&Başlangıç süre sınırı:"
 #: gamedialog.ui:269
 #, kde-format
 msgid "I&ncrement per move:"
-msgstr "Her hamlede &artır:"
+msgstr "Hamle başına &artış:"
 
 #: gamemanager.cpp:417
 #, kde-format
@@ -420,7 +420,7 @@ msgstr "Saat"
 #, kde-format
 msgctxt "@title:window Title of the list of all the moves made in the game"
 msgid "Move History"
-msgstr "Hareket Geçmişi"
+msgstr "Hamle Geçmişi"
 
 #: knights.cpp:197
 #, kde-format
@@ -432,7 +432,7 @@ msgstr "Oyunu Bırak"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Admit your inevitable defeat"
-msgstr "Kaçınılmaz yenilgini kabullen"
+msgstr "Kaçınılmaz yenilginizi kabullenin"
 
 #: knights.cpp:203
 #, kde-format
@@ -444,7 +444,7 @@ msgstr "Geri Al"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Take back your last move"
-msgstr "Son hareketini geri al"
+msgstr "Son hamlenizi geri alın"
 
 #: knights.cpp:210
 #, kde-format
@@ -456,7 +456,7 @@ msgstr "Yinele"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Repeat your last move"
-msgstr "Son hareketini yinele"
+msgstr "Son hamlenizi yineleyin"
 
 #: knights.cpp:218
 #, kde-format
@@ -468,7 +468,7 @@ msgstr "&Beraberlik Teklif Et"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Offer a draw to your opponent"
-msgstr "Rakibine beraberlik teklif et"
+msgstr "Rakibinize beraberlik teklif edin"
 
 #: knights.cpp:224
 #, kde-format
@@ -623,7 +623,7 @@ msgid ""
 "Would you like to save the move history?"
 msgstr ""
 "Bu, oyununuzu sonlandıracak.\n"
-"Hareket geçmişini kaydetmek istiyor musunuz?"
+"Hamle geçmişini kaydetmek istiyor musunuz?"
 
 #: knights.cpp:667
 #, kde-format
@@ -642,19 +642,20 @@ msgstr "Tahta için tema dosyası"
 #, kde-format
 msgid "whether to show a confirmation dialog before discarding game history"
 msgstr ""
-"Oyun geçmisini silmeden önce bir iletişim penceresinin çıkığ çıkmayacağı"
+"oyun geçmişi atılmadan önce onay iletişim kutusunun gösterilip "
+"gösterilmeyeceği"
 
 #. i18n: ectx: label, entry (dontAskInternal), group (Notification Messages)
 #: knights.kcfg:19
 #, kde-format
 msgid "internal variable controlling the confirm dialog"
-msgstr "dahili değişken, onay penceresi denetlesin"
+msgstr "dâhilî değişken, onay penceresi denetlesin"
 
 #. i18n: ectx: label, entry (animationSpeed), group (Preferences)
 #: knights.kcfg:31
 #, kde-format
 msgid "Moves animation speed"
-msgstr "Hareket canlandırma hızı"
+msgstr "Hamle canlandırma hızı"
 
 #. i18n: ectx: label, entry (animateBoard), group (Preferences)
 #: knights.kcfg:35
@@ -674,7 +675,7 @@ msgstr "yerel iki oyunculu kiteyken tahtanın dönüp dönmeyeceği"
 #: knights.kcfg:43
 #, kde-format
 msgid "whether to play move sounds"
-msgstr "ses çalınıp çalınmayacağı"
+msgstr "hamle seslerinin çalınıp çalınmayacağı"
 
 #. i18n: ectx: label, entry (borderDisplayType), group (Preferences)
 #: knights.kcfg:52
@@ -686,19 +687,19 @@ msgstr "satranç tahtası çerçeve türü"
 #: knights.kcfg:56
 #, kde-format
 msgid "show check marker"
-msgstr "şah göstergecini göster"
+msgstr "şah imleyicisini göster"
 
 #. i18n: ectx: label, entry (showMarker), group (Preferences)
 #: knights.kcfg:60
 #, kde-format
 msgid "show legal moves marker"
-msgstr "uygun hareket göstergecini göster"
+msgstr "kurallara uygun hamle imleyicisini göster"
 
 #. i18n: ectx: label, entry (showMotion), group (Preferences)
 #: knights.kcfg:64
 #, kde-format
 msgid "show opponents move marker"
-msgstr "rakibin hareketi göstergecini göster"
+msgstr "rakibin hamle imleyicisini göster"
 
 #. i18n: ectx: label, entry (showClock), group (Preferences)
 #: knights.kcfg:68
@@ -722,7 +723,7 @@ msgstr "protokol tarafından destekleniyorsa, metin konsolunu göster"
 #: knights.kcfg:80
 #, kde-format
 msgid "show move history"
-msgstr "hareket geçmişini göster"
+msgstr "hamle geçmişini göster"
 
 #. i18n: ectx: label, entry (timeLimit), group (Time Control)
 #: knights.kcfg:86
@@ -734,7 +735,7 @@ msgstr "her iki oyuncu için başlangıç süresi sınırı"
 #: knights.kcfg:90
 #, kde-format
 msgid "time increment per move (for Incremental time control)"
-msgstr "her hareketteki zaman artımı (artan süre kontrolü için)"
+msgstr "her hamledeki zaman artımı (artan süre kontrolü için)"
 
 #. i18n: ectx: label, entry (numberOfMoves), group (Time Control)
 #: knights.kcfg:94
@@ -743,7 +744,7 @@ msgid ""
 "the number of moves the player has to make in the specified time (for "
 "Conventional time control)"
 msgstr ""
-"belli bir sürede oyuncunun yapması gereken hareket sayısı (Geleneksel süre "
+"belli bir sürede oyuncunun yapması gereken hamle sayısı (geleneksel süre "
 "kontrolü için)"
 
 #. i18n: ectx: label, entry (timeEnabled), group (Time Control)
@@ -839,7 +840,7 @@ msgstr "satranç sunucusuna kendiliğinden oturum açılıp açılamayacağı"
 #: knights.kcfg:170
 #, kde-format
 msgid "delay before a computer's move is reported, in milliseconds"
-msgstr "rapor edilmiş bilgisayar hareketinden önceki gecikme"
+msgstr "rapor edilmiş bilgisayar hamlesinden önceki gecikme"
 
 #. i18n: ectx: label, entry (engineConfigurations), group (Protocols)
 #: knights.kcfg:174
@@ -863,7 +864,7 @@ msgstr "D-Bus üzerinden komutların kabul edilip edilmeyeceği"
 #: knightsui.rc:22
 #, kde-format
 msgid "Move"
-msgstr "Oynat"
+msgstr "Hamle"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: knightsui.rc:38
@@ -881,7 +882,7 @@ msgstr "Oyun Eylem Araç Çubuğu"
 #: knightsui.rc:58
 #, kde-format
 msgid "Dockable Windows Toolbar"
-msgstr "Kilitlenebilir Pencereler Araç Çubuğu"
+msgstr "Rıhtımlanabilir Pencereler Araç Çubuğu"
 
 #: knightsview.cpp:91
 #, kde-format
@@ -892,7 +893,7 @@ msgstr "Ayarlar değişti"
 #: knightsview_base.ui:14 main.cpp:45
 #, kde-format
 msgid "Knights"
-msgstr "K Satranç"
+msgstr "Knights"
 
 #: main.cpp:47
 #, kde-format
@@ -922,7 +923,7 @@ msgstr "Troy Corbin"
 #: main.cpp:54
 #, kde-format
 msgid "Original Knights for KDE3 and theme author"
-msgstr "KDE3 için özgün K Satranç ve tema yazarı"
+msgstr "KDE3 için özgün Knights ve tema yazarı"
 
 #: main.cpp:56
 #, kde-format
@@ -990,13 +991,13 @@ msgstr "Dış Programlar"
 #: prefs_access.ui:23
 #, kde-format
 msgid "Speak opponent's moves"
-msgstr "Rakibin hareketlerini seslendir"
+msgstr "Rakibin hamlelerini seslendir"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_allowExternalControl)
 #: prefs_access.ui:30
 #, kde-format
 msgid "Allow other programs to control Knights"
-msgstr "Diğer programların kontrol etmesine izin ver"
+msgstr "Diğer programların Knights’ı denetlemesine izin ver"
 
 #. i18n: ectx: property (title), widget (QGroupBox, animationGroup)
 #: prefs_base.ui:17
@@ -1050,28 +1051,28 @@ msgstr "Görünüş"
 #: prefs_base.ui:76
 #, kde-format
 msgid "Show &markers for:"
-msgstr "Şunun için &işaretçileri göster:"
+msgstr "Şunlar için &imleyicileri göster:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_showMarker)
 #: prefs_base.ui:86
 #, kde-format
 msgctxt "Option to show markers for"
 msgid "Legal moves"
-msgstr "Uygun hareket"
+msgstr "Kurallara uygun hamleler"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_showMotion)
 #: prefs_base.ui:99
 #, kde-format
 msgctxt "Option to show markers for"
 msgid "Opponent's move"
-msgstr "Rakibin hareketi"
+msgstr "Rakibin hamlesi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_showDanger)
 #: prefs_base.ui:109
 #, kde-format
 msgctxt "Option to show markers for"
 msgid "Check"
-msgstr "Kontrol"
+msgstr "Şah"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: prefs_base.ui:119
@@ -1095,7 +1096,7 @@ msgstr "Yalnızca kenarlıklar"
 #: prefs_base.ui:137
 #, kde-format
 msgid "Borders and notation"
-msgstr "Sınırlar ve gösterim"
+msgstr "Kenarlıklar ve gösterim"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: prefs_base.ui:148
@@ -1125,13 +1126,13 @@ msgstr "Kapatmadan önce onay penceresi göster"
 #: promotiondialog.ui:14
 #, kde-format
 msgid "Pawn Promotion"
-msgstr "Piyonun Vezir Olması"
+msgstr "Piyon Terfisi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: promotiondialog.ui:26
 #, kde-format
 msgid "Promote pawn to:"
-msgstr "Piyonu terfi ettir:"
+msgstr "Piyonun terfi edeceği taş:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonQueen)
 #: promotiondialog.ui:40
@@ -1165,7 +1166,7 @@ msgstr " diyor ki: "
 #: proto/chatwidget.cpp:95
 #, kde-format
 msgid "You: "
-msgstr "Sen: "
+msgstr "Siz: "
 
 #. i18n: ectx: property (text), widget (QPushButton, sendButton)
 #: proto/chatwidget.ui:20
@@ -1266,7 +1267,7 @@ msgstr "Bir Hesap Oluştur"
 #: proto/ficsdialog.ui:153
 #, kde-format
 msgid "Seek List"
-msgstr "Arama Listesi"
+msgstr "Rakip Arama Listesi"
 
 #. i18n: ectx: attribute (toolTip), widget (QWidget, joinTab)
 #: proto/ficsdialog.ui:156
@@ -1284,7 +1285,7 @@ msgstr "Oyuncu"
 #: proto/ficsdialog.ui:204
 #, kde-format
 msgid "Rating"
-msgstr "Sınıf"
+msgstr "Derecelendirme"
 
 #. i18n: ectx: property (text), widget (QTableWidget, offerTable)
 #: proto/ficsdialog.ui:209
@@ -1302,13 +1303,13 @@ msgstr "Artış"
 #: proto/ficsdialog.ui:219
 #, kde-format
 msgid "Rated"
-msgstr "Oran"
+msgstr "Dereceli"
 
 #. i18n: ectx: property (text), widget (QTableWidget, offerTable)
 #: proto/ficsdialog.ui:224
 #, kde-format
 msgid "Variant"
-msgstr "Fark"
+msgstr "Çeşit"
 
 #. i18n: ectx: property (text), widget (QTableWidget, offerTable)
 #: proto/ficsdialog.ui:229
@@ -1320,7 +1321,7 @@ msgstr "Renginiz"
 #: proto/ficsdialog.ui:238
 #, kde-format
 msgid "Seek Graph"
-msgstr "Arama Grafiği"
+msgstr "Rakip Arama Grafiği"
 
 #. i18n: ectx: attribute (toolTip), widget (QWidget, graphTab)
 #: proto/ficsdialog.ui:241
@@ -1344,7 +1345,7 @@ msgstr "Diğer oyuncular için bir ilan gönder"
 #: proto/ficsdialog.ui:267
 #, kde-format
 msgid "Rated match"
-msgstr "Oranlı eşleşme"
+msgstr "Dereceli karşılaşma"
 
 #. i18n: ectx: property (text), widget (QCheckBox, autoCheckBox)
 #: proto/ficsdialog.ui:274
@@ -1441,7 +1442,7 @@ msgstr "Zaman sınırı [dakika]"
 #: proto/seekgraph.cpp:27
 #, kde-format
 msgid "Opponent's rating"
-msgstr "Rakibin sınıfı"
+msgstr "Rakibin derecesi"
 
 #~ msgctxt "@title:window"
 #~ msgid "Save"
